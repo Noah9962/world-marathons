@@ -6,7 +6,7 @@
 
 Seven Majors, the races beyond them, and the 42,195 metres they all share.
 
-[**View the live site →**](https://noahymurphy-ctrl.github.io/world-marathons/)
+[**View the live site →**](https://noah9962.github.io/world-marathons/)
 
 <br>
 
